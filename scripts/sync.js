@@ -203,19 +203,17 @@ function parseCliArgs(argv) {
 }
 
 function parseNameStatusDiff(output) {
-  return output
-    .split(/\r?\n/)
-    .map((line) => line.trim())
-    .filter(Boolean)
-    .map((line) => {
-      const parts = line.split('\t');
-      const status = parts[0];
-      if (status.startsWith('R') || status.startsWith('C')) {
-        return normalizePath(parts[2]);
-      }
-      return normalizePath(parts[1]);
-    })
-    .filter(Boolean);
+  const tokens = output.split('\0');
+  const files = [];
+  for (let index = 0; index < tokens.length - 1; ) {
+    const status = tokens[index++];
+    if (status.startsWith('R') || status.startsWith('C')) index++;
+    const filePath = tokens[index++];
+    if (filePath && /^[ACMRT]/.test(status)) {
+      files.push({ path: normalizePath(filePath), status });
+    }
+  }
+  return files;
 }
 
 function defaultGit(args, cwd = process.cwd()) {
@@ -243,7 +241,17 @@ function canUseIncrementalDiff({ changedFrom, changedTo, git = defaultGit, cwd =
 
 function getChangedFiles({ changedFrom, changedTo, dir, git = defaultGit, cwd = process.cwd() }) {
   const output = git(
-    ['diff', '--name-status', '--diff-filter=ACMRT', changedFrom, changedTo, '--', dir],
+    [
+      'diff',
+      '--name-status',
+      '-z',
+      '--find-renames',
+      '--diff-filter=ACMRT',
+      changedFrom,
+      changedTo,
+      '--',
+      dir,
+    ],
     cwd,
   );
   return parseNameStatusDiff(output);
@@ -256,11 +264,10 @@ function resolveIncrementalTargets({ dir, fileMap, changedFiles }) {
     filePathToKey.set(normalizePath(`${dir}/${file.path}`), uniqueKey);
   }
 
-  const rankKeys = [];
-  const seenRankKeys = new Set();
+  const rankChanges = new Map();
   let syncCollection = false;
 
-  for (const changedFile of changedFiles.map(normalizePath)) {
+  for (const { path: changedFile, status } of changedFiles) {
     if (changedFile === configPath) {
       syncCollection = true;
       continue;
@@ -275,15 +282,15 @@ function resolveIncrementalTargets({ dir, fileMap, changedFiles }) {
       throw new Error(`Changed srk file ${changedFile} is not referenced by ${dir}/config.yaml`);
     }
 
-    if (!seenRankKeys.has(uniqueKey)) {
-      rankKeys.push(uniqueKey);
-      seenRankKeys.add(uniqueKey);
-    }
+    // Keep pure renames in the sync targets without reporting them as edits.
+    const change = /^[AC]/.test(status) ? 'added' : 'updated';
+    rankChanges.set(uniqueKey, status === 'R100' ? undefined : change);
   }
 
   return {
     fullSync: false,
-    rankKeys,
+    rankKeys: [...rankChanges.keys()],
+    rankChanges,
     syncCollection,
   };
 }
@@ -604,7 +611,9 @@ async function sync(dir, options = {}) {
     } else {
       logger.log(
         `Changed files: ${
-          targets.changedFiles.length ? targets.changedFiles.join(', ') : '(none)'
+          targets.changedFiles.length
+            ? targets.changedFiles.map((file) => file.path).join(', ')
+            : '(none)'
         }`,
       );
       logger.log(
@@ -660,7 +669,10 @@ async function sync(dir, options = {}) {
     logger.log(`Done in ${Date.now() - startedAt}ms`);
     const updatedRanks = files
       .filter((file, index) => rankResults[index].value === true)
-      .map(({ uniqueKey, name }) => ({ uniqueKey, name }));
+      .map(({ uniqueKey, name }) => {
+        const change = targets.rankChanges?.get(uniqueKey);
+        return change ? { uniqueKey, name, change } : { uniqueKey, name };
+      });
     const collectionUpdated = targets.syncCollection && !options.dryRun;
     return {
       synced: updatedRanks.length > 0 || collectionUpdated,

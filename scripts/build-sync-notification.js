@@ -2,7 +2,7 @@ const { randomUUID } = require('crypto');
 const { appendFileSync } = require('fs');
 
 const MAX_RANKLISTS = 10;
-const MAX_BODY_LENGTH = 4000;
+const MAX_CHANNEL_BODY_BYTES = 2048;
 
 function escapeMarkdownLabel(value) {
   return value
@@ -20,6 +20,52 @@ function ranklistLink({ uniqueKey, name }) {
   return `- [${escapeMarkdownLabel(name)}](https://rank.ac/${key})`;
 }
 
+function channelBodyBytes(body) {
+  return Buffer.byteLength(JSON.stringify(body), 'utf8') - 2; // Exclude the enclosing quotes.
+}
+
+function buildChannelBody(ranks) {
+  const sections = [
+    { heading: '新增榜单', change: 'added' },
+    { heading: '更新榜单', change: 'updated' },
+  ]
+    .map(({ heading, change }) => ({
+      heading,
+      links: ranks.filter((rank) => rank.change === change).map((rank) => rank.link),
+      shown: [],
+    }))
+    .filter(({ links }) => links.length > 0);
+
+  const render = () =>
+    sections
+      .map(({ heading, links, shown }) => {
+        const omitted = links.length - shown.length;
+        const lines = [`### ${heading}`, '', ...shown];
+        if (omitted) lines.push(`- … 另有 ${omitted} 个榜单`);
+        return lines.join('\n');
+      })
+      .join('\n\n');
+
+  let body = render();
+  let linkCount = 0;
+  const longestSection = Math.max(0, ...sections.map(({ links }) => links.length));
+  // Give both sections a chance to show links within the shared body budget.
+  for (let index = 0; index < longestSection && linkCount < MAX_RANKLISTS; index++) {
+    for (const { links, shown } of sections) {
+      if (index >= links.length || linkCount === MAX_RANKLISTS) continue;
+      shown.push(links[index]);
+      const candidate = render();
+      if (channelBodyBytes(candidate) > MAX_CHANNEL_BODY_BYTES) {
+        shown.pop();
+        continue;
+      }
+      body = candidate;
+      linkCount++;
+    }
+  }
+  return body;
+}
+
 function buildSyncNotification({ summary, commit, repositoryUrl, runUrl }) {
   if (
     !summary ||
@@ -33,10 +79,13 @@ function buildSyncNotification({ summary, commit, repositoryUrl, runUrl }) {
         typeof rank.uniqueKey !== 'string' ||
         !rank.uniqueKey.trim() ||
         typeof rank.name !== 'string' ||
-        !rank.name.trim(),
+        !rank.name.trim() ||
+        (rank.change !== undefined && !['added', 'updated'].includes(rank.change)),
     )
   ) {
-    throw new Error('Expected a completed sync summary with updated ranklists or collection metadata.');
+    throw new Error(
+      'Expected a completed sync summary with updated ranklists or collection metadata.',
+    );
   }
   if (!/^[0-9a-f]{40}$/i.test(commit || '')) {
     throw new Error('Expected the synchronized commit SHA.');
@@ -47,8 +96,7 @@ function buildSyncNotification({ summary, commit, repositoryUrl, runUrl }) {
     }
   }
 
-  const ranks = summary.updatedRanks;
-  const lines = ranks.map(ranklistLink);
+  const ranks = summary.updatedRanks.map((rank) => ({ ...rank, link: ranklistLink(rank) }));
   const heading = [
     '## Collection sync completed',
     '',
@@ -61,22 +109,13 @@ function buildSyncNotification({ summary, commit, repositoryUrl, runUrl }) {
     `Commit: [${commit.slice(0, 7)}](${repositoryUrl.replace(/\/$/, '')}/commit/${commit})`,
     `[View full sync summary](${runUrl}#summary)`,
   ];
-  const render = (count) => [
+  const markdown = [
     ...heading,
-    ...(ranks.length ? lines.slice(0, count) : ['No ranklists changed.']),
-    ...(count < ranks.length ? [`- … and ${ranks.length - count} more ranklists`] : []),
+    ...(ranks.length ? ranks.map((rank) => rank.link) : ['No ranklists changed.']),
     ...footer,
   ].join('\n');
 
-  let count = Math.min(MAX_RANKLISTS, ranks.length);
-  let body = render(count);
-  while (body.length > MAX_BODY_LENGTH && count > 0) {
-    body = render(--count);
-  }
-  if (body.length > MAX_BODY_LENGTH) {
-    throw new Error('Sync notification context exceeds the 4000-character body limit.');
-  }
-  return { body, markdown: render(ranks.length) };
+  return { body: buildChannelBody(ranks), markdown };
 }
 
 function main() {
@@ -90,6 +129,7 @@ function main() {
     throw new Error('GITHUB_OUTPUT and GITHUB_STEP_SUMMARY are required.');
   }
   appendFileSync(process.env.GITHUB_STEP_SUMMARY, `${markdown}\n`);
+  if (!body) return;
   const delimiter = `meowpush_${randomUUID()}`;
   appendFileSync(process.env.GITHUB_OUTPUT, `body<<${delimiter}\n${body}\n${delimiter}\n`);
 }

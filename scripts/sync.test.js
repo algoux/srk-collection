@@ -121,22 +121,33 @@ test('parseCliArgs allows empty changed-from so CI can fall back to full sync', 
   });
 });
 
-test('parseNameStatusDiff keeps changed srk files, config, and rename destinations', () => {
+test('parseNameStatusDiff keeps statuses and destination paths while ignoring deletions', () => {
   const changedFiles = parseNameStatusDiff(
     [
-      'M\tofficial/ccpc/foo.srk.json',
-      'M\tofficial/config.yaml',
-      'R100\tofficial/old.srk.json\tofficial/icpc/bar.srk.json',
-      'M\tREADME.md',
+      'A',
+      'official/ccpc/新榜单.srk.json',
+      'M',
+      'official/config.yaml',
+      'R099',
+      'official/old.srk.json',
+      'official/icpc/bar.srk.json',
+      'C100',
+      'official/source.srk.json',
+      'official/copy.srk.json',
+      'D',
+      'official/removed.srk.json',
+      'M',
+      'README.md',
       '',
-    ].join('\n'),
+    ].join('\0'),
   );
 
   assert.deepStrictEqual(changedFiles, [
-    'official/ccpc/foo.srk.json',
-    'official/config.yaml',
-    'official/icpc/bar.srk.json',
-    'README.md',
+    { path: 'official/ccpc/新榜单.srk.json', status: 'A' },
+    { path: 'official/config.yaml', status: 'M' },
+    { path: 'official/icpc/bar.srk.json', status: 'R099' },
+    { path: 'official/copy.srk.json', status: 'C100' },
+    { path: 'README.md', status: 'M' },
   ]);
 });
 
@@ -144,22 +155,32 @@ test('resolveIncrementalTargets maps changed files to rank keys and collection s
   const fileMap = {
     foo: { format: 'srk.json', path: 'ccpc/foo.srk.json', name: 'Foo' },
     bar: { format: 'srk.json', path: 'icpc/bar.srk.json', name: 'Bar' },
+    moved: { format: 'srk.json', path: 'icpc/moved.srk.json', name: 'Moved' },
+    copied: { format: 'srk.json', path: 'icpc/copied.srk.json', name: 'Copied' },
   };
 
   const targets = resolveIncrementalTargets({
     dir: 'official',
     fileMap,
     changedFiles: [
-      'official/ccpc/foo.srk.json',
-      'official/config.yaml',
-      'official/icpc/bar.srk.json',
-      'README.md',
+      { path: 'official/ccpc/foo.srk.json', status: 'A' },
+      { path: 'official/config.yaml', status: 'M' },
+      { path: 'official/icpc/bar.srk.json', status: 'R099' },
+      { path: 'official/icpc/moved.srk.json', status: 'R100' },
+      { path: 'official/icpc/copied.srk.json', status: 'C100' },
+      { path: 'README.md', status: 'M' },
     ],
   });
 
   assert.deepStrictEqual(targets, {
     fullSync: false,
-    rankKeys: ['foo', 'bar'],
+    rankKeys: ['foo', 'bar', 'moved', 'copied'],
+    rankChanges: new Map([
+      ['foo', 'added'],
+      ['bar', 'updated'],
+      ['moved', undefined],
+      ['copied', 'added'],
+    ]),
     syncCollection: true,
   });
 });
@@ -172,7 +193,7 @@ test('resolveIncrementalTargets fails when a changed srk file is not in config.y
         fileMap: {
           foo: { format: 'srk.json', path: 'ccpc/foo.srk.json', name: 'Foo' },
         },
-        changedFiles: ['official/ccpc/missing.srk.json'],
+        changedFiles: [{ path: 'official/ccpc/missing.srk.json', status: 'M' }],
       }),
     /not referenced by official\/config\.yaml/,
   );
@@ -184,12 +205,13 @@ test('resolveIncrementalTargets returns no work for unrelated files', () => {
     fileMap: {
       foo: { format: 'srk.json', path: 'ccpc/foo.srk.json', name: 'Foo' },
     },
-    changedFiles: ['README.md'],
+    changedFiles: [{ path: 'README.md', status: 'M' }],
   });
 
   assert.deepStrictEqual(targets, {
     fullSync: false,
     rankKeys: [],
+    rankChanges: new Map(),
     syncCollection: false,
   });
 });
@@ -734,6 +756,16 @@ for (const scenario of [
     expected: false,
     calls: [],
   },
+  {
+    name: 'deleted ranklist only',
+    options: {
+      changedFrom: 'base',
+      changedTo: 'head',
+      git: (args) => (args[0] === 'diff' ? 'D\0removed.srk.json\0' : ''),
+    },
+    expected: false,
+    calls: [],
+  },
   { name: 'failed sync', options: {}, failure: true, calls: ['get', 'patch'] },
 ]) {
   test(`sync reports completed updates: ${scenario.name}`, async () => {
@@ -835,9 +867,7 @@ function summarySyncOptions(tempDir, keys, request, extra = {}) {
     changedFrom: 'base',
     changedTo: 'head',
     git: (args) =>
-      args[0] === 'diff'
-        ? keys.map((key) => `M\t${tempDir}/${key}.srk.json`).join('\n')
-        : '',
+      args[0] === 'diff' ? keys.map((key) => `M\0${tempDir}/${key}.srk.json\0`).join('') : '',
     logger: { log: () => {}, error: () => {} },
     request,
     sleep: async () => {},
@@ -845,7 +875,7 @@ function summarySyncOptions(tempDir, keys, request, extra = {}) {
   };
 }
 
-test('sync lists only updated ranklists in source order after concurrent metadata updates', async () => {
+test('sync preserves Git change types for written ranklists in source order', async () => {
   const tempDir = await fs.mkdtemp(path.join(os.tmpdir(), 'sync-summary-test-'));
   try {
     const keys = ['first', 'unchanged', 'last'];
@@ -860,13 +890,29 @@ test('sync lists only updated ranklists in source order after concurrent metadat
       completed.push(key);
       return apiSuccess();
     });
-    const summary = await sync(tempDir, summarySyncOptions(tempDir, keys, request));
+    const options = summarySyncOptions(tempDir, keys, request, {
+      git: (args) =>
+        args[0] === 'diff'
+          ? [
+              'A',
+              `${tempDir}/first.srk.json`,
+              'M',
+              `${tempDir}/unchanged.srk.json`,
+              'M',
+              `${tempDir}/last.srk.json`,
+              'D',
+              `${tempDir}/removed.srk.json`,
+              '',
+            ].join('\0')
+          : '',
+    });
+    const summary = await sync(tempDir, options);
     assert.deepStrictEqual(completed, ['last', 'first']);
     assert.deepStrictEqual(summary, {
       synced: true,
       updatedRanks: [
-        { uniqueKey: 'first', name: 'first Contest' },
-        { uniqueKey: 'last', name: 'last Contest' },
+        { uniqueKey: 'first', name: 'first Contest', change: 'added' },
+        { uniqueKey: 'last', name: 'last Contest', change: 'updated' },
       ],
       collectionUpdated: false,
     });
@@ -913,7 +959,7 @@ test('sync reports collection-only updates without listing unchanged ranklists',
     const summary = await sync(
       tempDir,
       summarySyncOptions(tempDir, [], request, {
-        git: (args) => (args[0] === 'diff' ? `M\t${tempDir}/config.yaml` : ''),
+        git: (args) => (args[0] === 'diff' ? `M\0${tempDir}/config.yaml\0` : ''),
       }),
     );
     assert.deepStrictEqual(writes, [`collections/${encodeURIComponent(tempDir)}`]);

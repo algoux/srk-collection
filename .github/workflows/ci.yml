@@ -62,10 +62,11 @@ jobs:
       - name: Notify collection sync success
         if: ${{ success() && steps.notification.outcome == 'success' && steps.notification.outputs.body != '' }}
         continue-on-error: true
-        uses: azurdream/meowpush-gh-actions@v1
+        uses: azurdream/meowpush-gh-actions@v2
         with:
-          key: ${{ secrets.MEOWPUSH_KEY }}
+          mode: channel
+          key: ${{ secrets.MEOWPUSH_CHANNEL_KEY }}
+          topic-id: ${{ vars.MEOWPUSH_CHANNEL_TOPIC_ID }}
           title: '${{ github.repository }} Sync Success'
           body: ${{ steps.notification.outputs.body }}
           url: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
-          group: github-actions
