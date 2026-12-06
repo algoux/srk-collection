@@ -31,7 +31,7 @@ function buildChannelBody(ranks) {
   ]
     .map(({ heading, change }) => ({
       heading,
-      links: ranks.filter((rank) => rank.change === change).map((rank) => rank.link),
+      links: ranks.filter((rank) => rank.change === change).map(ranklistLink),
       shown: [],
     }))
     .filter(({ links }) => links.length > 0);
@@ -66,25 +66,33 @@ function buildChannelBody(ranks) {
   return body;
 }
 
+function isRanklistArray(ranks) {
+  return (
+    Array.isArray(ranks) &&
+    ranks.every(
+      (rank) =>
+        rank &&
+        typeof rank.uniqueKey === 'string' &&
+        rank.uniqueKey.trim() &&
+        typeof rank.name === 'string' &&
+        rank.name.trim() &&
+        (rank.change === undefined || ['added', 'updated'].includes(rank.change)),
+    )
+  );
+}
+
 function buildSyncNotification({ summary, commit, repositoryUrl, runUrl }) {
+  const changedRanks = summary?.changedRanks ?? summary?.updatedRanks;
   if (
     !summary ||
-    summary.synced !== true ||
     typeof summary.collectionUpdated !== 'boolean' ||
-    !Array.isArray(summary.updatedRanks) ||
-    (summary.updatedRanks.length === 0 && !summary.collectionUpdated) ||
-    summary.updatedRanks.some(
-      (rank) =>
-        !rank ||
-        typeof rank.uniqueKey !== 'string' ||
-        !rank.uniqueKey.trim() ||
-        typeof rank.name !== 'string' ||
-        !rank.name.trim() ||
-        (rank.change !== undefined && !['added', 'updated'].includes(rank.change)),
-    )
+    !isRanklistArray(summary.updatedRanks) ||
+    !isRanklistArray(changedRanks) ||
+    summary.synced !== (summary.collectionUpdated || summary.updatedRanks.length > 0) ||
+    (!summary.synced && changedRanks.length === 0)
   ) {
     throw new Error(
-      'Expected a completed sync summary with updated ranklists or collection metadata.',
+      'Expected a completed sync summary with ranklist changes, writes, or collection metadata.',
     );
   }
   if (!/^[0-9a-f]{40}$/i.test(commit || '')) {
@@ -96,11 +104,13 @@ function buildSyncNotification({ summary, commit, repositoryUrl, runUrl }) {
     }
   }
 
-  const ranks = summary.updatedRanks.map((rank) => ({ ...rank, link: ranklistLink(rank) }));
+  const { updatedRanks } = summary;
+  const writtenKeys = new Set(updatedRanks.map((rank) => rank.uniqueKey));
+  const upToDateRanks = changedRanks.filter((rank) => !writtenKeys.has(rank.uniqueKey));
   const heading = [
     '## Collection sync completed',
     '',
-    `**Updated ranklists:** ${ranks.length}`,
+    `**Ranklists written to RankLand:** ${updatedRanks.length}`,
     ...(summary.collectionUpdated ? ['Collection metadata updated.'] : []),
     '',
   ];
@@ -111,11 +121,14 @@ function buildSyncNotification({ summary, commit, repositoryUrl, runUrl }) {
   ];
   const markdown = [
     ...heading,
-    ...(ranks.length ? ranks.map((rank) => rank.link) : ['No ranklists changed.']),
+    ...(updatedRanks.length ? updatedRanks.map(ranklistLink) : ['No ranklists were written.']),
+    ...(upToDateRanks.length
+      ? ['', '### Already up to date in RankLand', '', ...upToDateRanks.map(ranklistLink)]
+      : []),
     ...footer,
   ].join('\n');
 
-  return { body: buildChannelBody(ranks), markdown };
+  return { body: buildChannelBody(changedRanks), markdown };
 }
 
 function main() {

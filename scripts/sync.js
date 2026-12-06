@@ -625,7 +625,7 @@ async function sync(dir, options = {}) {
 
     if (targets.rankKeys.length === 0 && !targets.syncCollection) {
       logger.log('No relevant changes found, skipping sync');
-      return { synced: false, updatedRanks: [], collectionUpdated: false };
+      return { synced: false, updatedRanks: [], changedRanks: [], collectionUpdated: false };
     }
 
     const files = prepareSyncFiles(dir, fileMap, targets.rankKeys);
@@ -667,16 +667,17 @@ async function sync(dir, options = {}) {
     }
 
     logger.log(`Done in ${Date.now() - startedAt}ms`);
-    const updatedRanks = files
-      .filter((file, index) => rankResults[index].value === true)
-      .map(({ uniqueKey, name }) => {
-        const change = targets.rankChanges?.get(uniqueKey);
-        return change ? { uniqueKey, name, change } : { uniqueKey, name };
-      });
+    const ranks = files.map(({ uniqueKey, name }) => {
+      const change = targets.rankChanges?.get(uniqueKey);
+      return change ? { uniqueKey, name, change } : { uniqueKey, name };
+    });
+    const updatedRanks = ranks.filter((_, index) => rankResults[index].value === true);
+    const changedRanks = options.dryRun ? [] : ranks.filter((rank) => rank.change);
     const collectionUpdated = targets.syncCollection && !options.dryRun;
     return {
       synced: updatedRanks.length > 0 || collectionUpdated,
       updatedRanks,
+      changedRanks,
       collectionUpdated,
     };
   } finally {
@@ -704,7 +705,12 @@ async function main(argv = process.argv.slice(2)) {
       try {
         await fs.appendFile(
           process.env.GITHUB_OUTPUT,
-          `synced=${result.synced}\nsummary=${JSON.stringify(result)}\n`,
+          [
+            `synced=${result.synced}`,
+            `has_rank_changes=${result.changedRanks.length > 0}`,
+            `summary=${JSON.stringify(result)}`,
+            '',
+          ].join('\n'),
         );
       } catch (error) {
         console.warn('Unable to write sync notification outputs:', error.message);

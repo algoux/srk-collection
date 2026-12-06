@@ -50,7 +50,7 @@ jobs:
 
       - name: Prepare collection sync notification
         id: notification
-        if: ${{ success() && steps.sync.outputs.synced == 'true' }}
+        if: ${{ success() && (steps.sync.outputs.synced == 'true' || steps.sync.outputs.has_rank_changes == 'true') }}
         continue-on-error: true
         env:
           SYNC_SUMMARY: ${{ steps.sync.outputs.summary }}

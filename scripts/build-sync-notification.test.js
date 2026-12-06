@@ -84,7 +84,7 @@ test('keeps collection-only updates in the job summary and skips the channel bod
   const { body, markdown } = buildSyncNotification({ ...context, summary });
   assert.equal(body, '');
   assert(markdown.includes('Collection metadata updated.'));
-  assert(markdown.includes('No ranklists changed.'));
+  assert(markdown.includes('No ranklists were written.'));
 });
 
 test('keeps writes without a classified Git change out of the channel body', () => {

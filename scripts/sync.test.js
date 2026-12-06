@@ -18,6 +18,7 @@ const {
   syncCollection,
   withRequestRetry,
 } = require('./sync');
+const { buildSyncNotification } = require('./build-sync-notification');
 const { LogicException, assertApiSuccess } = require('./rankland-v2-api');
 
 const tests = [];
@@ -794,6 +795,7 @@ for (const scenario of [
         assert.deepStrictEqual(await result, {
           synced: scenario.expected,
           updatedRanks: [],
+          changedRanks: [],
           collectionUpdated: scenario.expected,
         });
       }
@@ -914,8 +916,55 @@ test('sync preserves Git change types for written ranklists in source order', as
         { uniqueKey: 'first', name: 'first Contest', change: 'added' },
         { uniqueKey: 'last', name: 'last Contest', change: 'updated' },
       ],
+      changedRanks: [
+        { uniqueKey: 'first', name: 'first Contest', change: 'added' },
+        { uniqueKey: 'unchanged', name: 'unchanged Contest', change: 'updated' },
+        { uniqueKey: 'last', name: 'last Contest', change: 'updated' },
+      ],
       collectionUpdated: false,
     });
+  } finally {
+    await fs.remove(tempDir);
+  }
+});
+
+test('a Git addition remains in the channel body when the matching rank needs no writes', async () => {
+  const tempDir = await fs.mkdtemp(path.join(os.tmpdir(), 'sync-summary-test-'));
+  try {
+    const files = await prepareSyncSummaryFixture(tempDir, ['foo']);
+    const writes = [];
+    const request = makeSummaryRequest(files, [], async (url) => {
+      writes.push(url);
+      return apiSuccess();
+    });
+    for (const collectionUpdated of [false, true]) {
+      const diff = `${
+        collectionUpdated ? `M\0${tempDir}/config.yaml\0` : ''
+      }A\0${tempDir}/foo.srk.json\0`;
+      const options = summarySyncOptions(tempDir, [], request, {
+        git: (args) => (args[0] === 'diff' ? diff : ''),
+      });
+      writes.length = 0;
+      const summary = await sync(tempDir, options);
+      assert.deepStrictEqual(
+        writes,
+        collectionUpdated ? [`collections/${encodeURIComponent(tempDir)}`] : [],
+      );
+      assert.strictEqual(summary.synced, collectionUpdated);
+      assert.deepStrictEqual(summary.updatedRanks, []);
+      const { body, markdown } = buildSyncNotification({
+        summary,
+        commit: 'ac6f847b8d0b79c35a7fc5a1dbbb088cfadfb291',
+        repositoryUrl: 'https://github.com/algoux/srk-collection',
+        runUrl: 'https://github.com/algoux/srk-collection/actions/runs/47645457770',
+      });
+      assert.strictEqual(body, '### 新增榜单\n\n- [foo Contest](https://rank.ac/foo)');
+      assert(
+        markdown.includes(
+          '### Already up to date in RankLand\n\n- [foo Contest](https://rank.ac/foo)',
+        ),
+      );
+    }
   } finally {
     await fs.remove(tempDir);
   }
@@ -939,6 +988,9 @@ for (const scenario of [
       assert.deepStrictEqual(summary, {
         synced: false,
         updatedRanks: [],
+        changedRanks: scenario.dryRun
+          ? []
+          : [{ uniqueKey: 'foo', name: 'foo Contest', change: 'updated' }],
         collectionUpdated: false,
       });
     } finally {
@@ -966,6 +1018,7 @@ test('sync reports collection-only updates without listing unchanged ranklists',
     assert.deepStrictEqual(summary, {
       synced: true,
       updatedRanks: [],
+      changedRanks: [],
       collectionUpdated: true,
     });
   } finally {
