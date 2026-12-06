@@ -67,5 +67,5 @@ jobs:
           mode: channel
           key: ${{ secrets.MEOWPUSH_CHANNEL_KEY }}
           topic-id: ${{ vars.MEOWPUSH_CHANNEL_TOPIC_ID }}
-          title: 榜单更新已发布
+          title: RankLand 榜单更新
           body: ${{ steps.notification.outputs.body }}
