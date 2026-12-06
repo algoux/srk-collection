@@ -42,6 +42,9 @@ root:
             - path: icpc2026shenyang
               format: srk.json
               name: 2026-11-15 沈阳站
+            - path: icpc2026shanghai
+              format: srk.json
+              name: 2026-12-06 上海站
         - path: icpc2025
           name: ICPC 2025 (50th)
           children:
