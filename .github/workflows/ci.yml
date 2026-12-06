@@ -67,6 +67,5 @@ jobs:
           mode: channel
           key: ${{ secrets.MEOWPUSH_CHANNEL_KEY }}
           topic-id: ${{ vars.MEOWPUSH_CHANNEL_TOPIC_ID }}
-          title: '${{ github.repository }} Sync Success'
+          title: 榜单更新已发布
           body: ${{ steps.notification.outputs.body }}
-          url: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}

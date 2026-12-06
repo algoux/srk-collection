@@ -958,7 +958,7 @@ test('a Git addition remains in the channel body when the matching rank needs no
         repositoryUrl: 'https://github.com/algoux/srk-collection',
         runUrl: 'https://github.com/algoux/srk-collection/actions/runs/47645457770',
       });
-      assert.strictEqual(body, '### 新增榜单\n\n- [foo Contest](https://rank.ac/foo)');
+      assert.strictEqual(body, '新增榜单\n\n- [foo Contest](https://rank.ac/foo)');
       assert(
         markdown.includes(
           '### Already up to date in RankLand\n\n- [foo Contest](https://rank.ac/foo)',

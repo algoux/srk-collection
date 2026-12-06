@@ -37,12 +37,12 @@ test('lists added and updated ranklists in separate sections with canonical shor
   assert.equal(
     body,
     [
-      '### 新增榜单',
+      '新增榜单',
       '',
       '- [Contest 2](https://rank.ac/contest-2)',
       '- [Contest 4](https://rank.ac/contest-4)',
       '',
-      '### 更新榜单',
+      '更新榜单',
       '',
       '- [Contest 1](https://rank.ac/contest-1)',
       '- [Contest 3](https://rank.ac/contest-3)',
@@ -72,7 +72,7 @@ test('preserves source titles and safely escapes Markdown and short URL path cha
     change: 'updated',
   };
   const { body } = buildSyncNotification({ ...context, summary });
-  assert(body.startsWith('### 更新榜单\n\n'));
+  assert(body.startsWith('更新榜单\n\n'));
   assert(!body.includes('新增榜单'));
   assert(body.includes('[Final \\[A\\]\\* &lt;tag&gt; &amp; Cup Injected]'));
   assert(body.includes('(https://rank.ac/contest%2Fone%20%28final%29%3F%23%E4%B8%AD)'));
@@ -92,7 +92,7 @@ test('keeps writes without a classified Git change out of the channel body', () 
   delete summary.updatedRanks[0].change;
   summary.updatedRanks[1].change = 'added';
   const { body, markdown } = buildSyncNotification({ ...context, summary });
-  assert.equal(body, '### 新增榜单\n\n- [Contest 2](https://rank.ac/contest-2)');
+  assert.equal(body, '新增榜单\n\n- [Contest 2](https://rank.ac/contest-2)');
   assert(markdown.includes('https://rank.ac/contest-1'));
   delete summary.updatedRanks[1].change;
   assert.equal(buildSyncNotification({ ...context, summary }).body, '');

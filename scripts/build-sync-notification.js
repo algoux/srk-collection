@@ -40,7 +40,7 @@ function buildChannelBody(ranks) {
     sections
       .map(({ heading, links, shown }) => {
         const omitted = links.length - shown.length;
-        const lines = [`### ${heading}`, '', ...shown];
+        const lines = [heading, '', ...shown];
         if (omitted) lines.push(`- … 另有 ${omitted} 个榜单`);
         return lines.join('\n');
       })
