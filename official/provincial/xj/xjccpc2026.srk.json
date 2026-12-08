@@ -1,0 +1,9467 @@
+{
+  "type": "general",
+  "version": "0.3.13",
+  "contest": {
+    "title": {
+      "zh-CN": "2026年CCPC新疆维吾尔自治区大学生程序设计竞赛",
+      "fallback": "2026年CCPC新疆维吾尔自治区大学生程序设计竞赛"
+    },
+    "startAt": "2026-11-29T12:00:00+08:00",
+    "duration": [
+      5,
+      "h"
+    ],
+    "frozenDuration": [
+      1,
+      "h"
+    ],
+    "refLinks": [
+      {
+        "link": "https://ac.nowcoder.com/acm/contest/142934",
+        "title": {
+          "zh-CN": "原始榜单",
+          "fallback": "Original Ranklist"
+        }
+      }
+    ]
+  },
+  "contributors": [
+    "algoUX (https://algoux.org)",
+    "Umiyuri (https://codeforces.com/profile/Umiyuri)"
+  ],
+  "series": [
+    {
+      "title": "#",
+      "segments": [
+        {
+          "style": "gold",
+          "title": "Gold Award"
+        },
+        {
+          "style": "silver",
+          "title": "Silver Award"
+        },
+        {
+          "style": "bronze",
+          "title": "Bronze Award"
+        }
+      ],
+      "rule": {
+        "preset": "ICPC",
+        "options": {
+          "count": {
+            "value": [
+              3,
+              4,
+              7
+            ]
+          }
+        }
+      }
+    },
+    {
+      "title": "R#",
+      "rule": {
+        "preset": "Normal"
+      }
+    },
+    {
+      "title": "S#",
+      "rule": {
+        "preset": "UniqByUserField",
+        "options": {
+          "field": "organization",
+          "includeOfficialOnly": true
+        }
+      }
+    }
+  ],
+  "sorter": {
+    "algorithm": "ICPC",
+    "config": {
+      "noPenaltyResults": [
+        "FB",
+        "AC",
+        "?",
+        "NOUT",
+        "CE",
+        "UKE",
+        null
+      ],
+      "penalty": [
+        20,
+        "min"
+      ],
+      "timePrecision": "s"
+    }
+  },
+  "markers": [
+    {
+      "id": "female",
+      "label": "女队",
+      "style": "pink"
+    }
+  ],
+  "problems": [
+    {
+      "alias": "A",
+      "title": "人机验证",
+      "link": "https://ac.nowcoder.com/acm/contest/142934/A",
+      "statistics": {
+        "accepted": 57,
+        "submitted": 60
+      }
+    },
+    {
+      "alias": "B",
+      "title": "人类变量",
+      "link": "https://ac.nowcoder.com/acm/contest/142934/B",
+      "statistics": {
+        "accepted": 57,
+        "submitted": 62
+      }
+    },
+    {
+      "alias": "C",
+      "title": "你敢割主办方就敢认",
+      "link": "https://ac.nowcoder.com/acm/contest/142934/C",
+      "statistics": {
+        "accepted": 0,
+        "submitted": 6
+      }
+    },
+    {
+      "alias": "D",
+      "title": "模块装箱",
+      "link": "https://ac.nowcoder.com/acm/contest/142934/D",
+      "statistics": {
+        "accepted": 22,
+        "submitted": 125
+      }
+    },
+    {
+      "alias": "E",
+      "title": "MEX问题",
+      "link": "https://ac.nowcoder.com/acm/contest/142934/E",
+      "statistics": {
+        "accepted": 21,
+        "submitted": 156
+      }
+    },
+    {
+      "alias": "F",
+      "title": "依旧MEX问题",
+      "link": "https://ac.nowcoder.com/acm/contest/142934/F",
+      "statistics": {
+        "accepted": 0,
+        "submitted": 6
+      }
+    },
+    {
+      "alias": "G",
+      "title": "追忆墨聚",
+      "link": "https://ac.nowcoder.com/acm/contest/142934/G",
+      "statistics": {
+        "accepted": 0,
+        "submitted": 11
+      }
+    },
+    {
+      "alias": "H",
+      "title": "源工重镇",
+      "link": "https://ac.nowcoder.com/acm/contest/142934/H",
+      "statistics": {
+        "accepted": 7,
+        "submitted": 14
+      }
+    },
+    {
+      "alias": "I",
+      "title": "紧急预算否决",
+      "link": "https://ac.nowcoder.com/acm/contest/142934/I",
+      "statistics": {
+        "accepted": 8,
+        "submitted": 49
+      }
+    },
+    {
+      "alias": "J",
+      "title": "好区分度",
+      "link": "https://ac.nowcoder.com/acm/contest/142934/J",
+      "statistics": {
+        "accepted": 9,
+        "submitted": 19
+      }
+    },
+    {
+      "alias": "K",
+      "title": "互质接力",
+      "link": "https://ac.nowcoder.com/acm/contest/142934/K",
+      "statistics": {
+        "accepted": 2,
+        "submitted": 6
+      }
+    }
+  ],
+  "rows": [
+    {
+      "user": {
+        "id": "1030015398",
+        "name": {
+          "zh-CN": "对影成三人",
+          "en-US": "Runtime Error",
+          "fallback": "对影成三人"
+        },
+        "organization": "新疆大学",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "黄常远"
+          },
+          {
+            "name": "安外尔艾力西尔"
+          },
+          {
+            "name": "梁家祥"
+          },
+          {
+            "name": "萨塔尔衣克买提",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 8,
+        "time": [
+          45840,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            12,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                12,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            211,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                211,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "RJ",
+          "tries": 2,
+          "solutions": [
+            {
+              "result": "CE",
+              "time": [
+                17091,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17109,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17480,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 2,
+          "time": [
+            3836,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                3647,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                3836,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "FB",
+          "tries": 1,
+          "time": [
+            1516,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "FB",
+              "time": [
+                1516,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "RJ",
+          "tries": 1,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                17492,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "RJ",
+          "tries": 1,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                17500,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            11309,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                11309,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            12314,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                12314,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "FB",
+          "tries": 1,
+          "time": [
+            6249,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "FB",
+              "time": [
+                6249,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "FB",
+          "tries": 1,
+          "time": [
+            9193,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "FB",
+              "time": [
+                9193,
+                "s"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015390",
+        "name": {
+          "zh-CN": "红烧基米饭",
+          "en-US": "Braised Chicken with Rice",
+          "fallback": "红烧基米饭"
+        },
+        "organization": "新疆大学",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "耿子卓"
+          },
+          {
+            "name": "谢安"
+          },
+          {
+            "name": "陈铖"
+          },
+          {
+            "name": "刘浩然",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 8,
+        "time": [
+          52296,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            112,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                112,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            270,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                270,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "AC",
+          "tries": 3,
+          "time": [
+            3391,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                2442,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                2488,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                3391,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            4478,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                4478,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "RJ",
+          "tries": 1,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                17333,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "FB",
+          "tries": 1,
+          "time": [
+            6362,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "FB",
+              "time": [
+                6362,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 3,
+          "time": [
+            11643,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "RTE",
+              "time": [
+                11264,
+                "s"
+              ]
+            },
+            {
+              "result": "MLE",
+              "time": [
+                11366,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                11643,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            7941,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                7941,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            13299,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                13299,
+                "s"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015389",
+        "name": {
+          "zh-CN": "混子老登",
+          "en-US": "Elderly Team",
+          "fallback": "混子老登"
+        },
+        "organization": "新疆大学",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "邱桐"
+          },
+          {
+            "name": "陶文喆"
+          },
+          {
+            "name": "左佳鹏"
+          },
+          {
+            "name": "刘浩然",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 7,
+        "time": [
+          57432,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            175,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                175,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            341,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                341,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "RJ",
+          "tries": 1,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                17583,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            8343,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                8343,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 2,
+          "time": [
+            10729,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                10678,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                10729,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "RJ",
+          "tries": 1,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                17576,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "RJ",
+          "tries": 1,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                17548,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            16178,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                16178,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            13785,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                13785,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            6681,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                6681,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "RJ",
+          "tries": 1,
+          "solutions": [
+            {
+              "result": "TLE",
+              "time": [
+                17534,
+                "s"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015388",
+        "name": {
+          "zh-CN": "夕阳红养老队",
+          "en-US": "Sunset Red Elderly Team",
+          "fallback": "夕阳红养老队"
+        },
+        "organization": "新疆大学",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "吴华威"
+          },
+          {
+            "name": "古恩豪"
+          },
+          {
+            "name": "吕文钦"
+          },
+          {
+            "name": "刘浩然",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 6,
+        "time": [
+          23525,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            92,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                92,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            232,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                232,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "RJ",
+          "tries": 1,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                17919,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "FB",
+          "tries": 1,
+          "time": [
+            1299,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "FB",
+              "time": [
+                1299,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            2149,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                2149,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "RJ",
+          "tries": 1,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                17930,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "RJ",
+          "tries": 1,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                17935,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            8951,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                8951,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "RJ",
+          "tries": 8,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                13411,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                16560,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                16980,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17173,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17201,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17297,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17885,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17904,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            10802,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                10802,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "RJ",
+          "tries": 1,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                17791,
+                "s"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015377",
+        "name": {
+          "zh-CN": "听说有白饭就来了",
+          "en-US": "big fat blue fish",
+          "fallback": "听说有白饭就来了"
+        },
+        "organization": "新疆大学",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "姚孟嘉"
+          },
+          {
+            "name": "王亚旭"
+          },
+          {
+            "name": "张普文"
+          },
+          {
+            "name": "刘浩然",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 6,
+        "time": [
+          41847,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            18,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                18,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            261,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                261,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "AC",
+          "tries": 2,
+          "time": [
+            4745,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                3621,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                4745,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            7943,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                7943,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "AC",
+          "tries": 5,
+          "time": [
+            16526,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                15279,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                15386,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                15996,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                16420,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                16526,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            6354,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                6354,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015375",
+        "name": {
+          "zh-CN": "哇呜呜",
+          "en-US": "www",
+          "fallback": "哇呜呜"
+        },
+        "organization": "新疆大学",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "韦友晨"
+          },
+          {
+            "name": "张家豪"
+          },
+          {
+            "name": "萨塔尔衣克买提",
+            "role": "coach"
+          },
+          {
+            "name": "廖媛媛",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 6,
+        "time": [
+          55553,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            74,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                74,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            231,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                231,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "AC",
+          "tries": 2,
+          "time": [
+            9973,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                8420,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                9973,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            13457,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                13457,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "RJ",
+          "tries": 4,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                15928,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                16499,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17649,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17892,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 3,
+          "time": [
+            15157,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                14866,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                15000,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                15157,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            13061,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                13061,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015365",
+        "name": {
+          "zh-CN": "石河子炸金王",
+          "en-US": "GOLD SUCKER",
+          "fallback": "石河子炸金王"
+        },
+        "organization": "石河子大学",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "王远"
+          },
+          {
+            "name": "杨力豪"
+          },
+          {
+            "name": "王善珑"
+          },
+          {
+            "name": "郑煜辰",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 5,
+        "time": [
+          26029,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            10,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                10,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "FB",
+          "tries": 1,
+          "time": [
+            148,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "FB",
+              "time": [
+                148,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            4762,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                4762,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            7467,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                7467,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "RJ",
+          "tries": 1,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                16123,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            13642,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                13642,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015366",
+        "name": {
+          "zh-CN": "崩铁小分队",
+          "en-US": "Star Rail Squad",
+          "fallback": "崩铁小分队"
+        },
+        "organization": "石河子大学",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "卢楚涵"
+          },
+          {
+            "name": "王亚琦"
+          },
+          {
+            "name": "周子仁"
+          },
+          {
+            "name": "朱东芹",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 5,
+        "time": [
+          40519,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            113,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                113,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            368,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                368,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "RJ",
+          "tries": 6,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                5185,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                5554,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                8199,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                11539,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                11638,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                11759,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            12986,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                12986,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 2,
+          "time": [
+            15029,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                14873,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                15029,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            10823,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                10823,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015386",
+        "name": {
+          "zh-CN": "故事不知从何而始",
+          "en-US": "Hello,Story",
+          "fallback": "故事不知从何而始"
+        },
+        "organization": "新疆大学",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "肖甲昊"
+          },
+          {
+            "name": "伍仪鉴"
+          },
+          {
+            "name": "宋文浩"
+          },
+          {
+            "name": "刘浩然",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 5,
+        "time": [
+          49904,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            82,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                82,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            401,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                401,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "AC",
+          "tries": 6,
+          "time": [
+            11642,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                8171,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                8691,
+                "s"
+              ]
+            },
+            {
+              "result": "TLE",
+              "time": [
+                10223,
+                "s"
+              ]
+            },
+            {
+              "result": "TLE",
+              "time": [
+                10322,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                11567,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                11642,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 3,
+          "time": [
+            12675,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "TLE",
+              "time": [
+                12484,
+                "s"
+              ]
+            },
+            {
+              "result": "TLE",
+              "time": [
+                12551,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                12675,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            16704,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                16704,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "RJ",
+          "tries": 1,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                17976,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015393",
+        "name": {
+          "zh-CN": "尤里卡",
+          "en-US": "Eureka",
+          "fallback": "尤里卡"
+        },
+        "organization": "新疆大学",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "袁艺帆"
+          },
+          {
+            "name": "王佳乐"
+          },
+          {
+            "name": "马世旺"
+          },
+          {
+            "name": "萨塔尔衣克买提",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 4,
+        "time": [
+          21325,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            173,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                173,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            491,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                491,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "AC",
+          "tries": 2,
+          "time": [
+            6274,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                5225,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                6274,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            13187,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                13187,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "RJ",
+          "tries": 1,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                17697,
+                "s"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015399",
+        "name": {
+          "zh-CN": "终于报上名了",
+          "en-US": "Finally successfully submit",
+          "fallback": "终于报上名了"
+        },
+        "organization": "新疆大学",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "梁一鸣"
+          },
+          {
+            "name": "荣令波"
+          },
+          {
+            "name": "夏鸣羽"
+          },
+          {
+            "name": "周家辉",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 4,
+        "time": [
+          21456,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            95,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                95,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            333,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                333,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "AC",
+          "tries": 3,
+          "time": [
+            4012,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                2994,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                3186,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                4012,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            14616,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                14616,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015355",
+        "name": {
+          "zh-CN": "平步青云",
+          "en-US": "SoaringAscent",
+          "fallback": "平步青云"
+        },
+        "organization": "昌吉学院",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "王文广"
+          },
+          {
+            "name": "刘泽宇"
+          },
+          {
+            "name": "陈信宇"
+          },
+          {
+            "name": "仇岗",
+            "role": "coach"
+          },
+          {
+            "name": "张康",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 4,
+        "time": [
+          23581,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            8,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                8,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            200,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                200,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "RJ",
+          "tries": 5,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                16814,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                16954,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17272,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17464,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17720,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "RJ",
+          "tries": 3,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                5788,
+                "s"
+              ]
+            },
+            {
+              "result": "TLE",
+              "time": [
+                9459,
+                "s"
+              ]
+            },
+            {
+              "result": "TLE",
+              "time": [
+                10989,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 4,
+          "time": [
+            6653,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "TLE",
+              "time": [
+                4929,
+                "s"
+              ]
+            },
+            {
+              "result": "TLE",
+              "time": [
+                6328,
+                "s"
+              ]
+            },
+            {
+              "result": "TLE",
+              "time": [
+                6513,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                6653,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "FB",
+          "tries": 3,
+          "time": [
+            10720,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                9041,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                10535,
+                "s"
+              ]
+            },
+            {
+              "result": "FB",
+              "time": [
+                10720,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015401",
+        "name": {
+          "zh-CN": "史莱克学院",
+          "en-US": "wantacacac",
+          "fallback": "史莱克学院"
+        },
+        "organization": "新疆工程学院",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "尹俊保"
+          },
+          {
+            "name": "温言好"
+          },
+          {
+            "name": "干悦"
+          },
+          {
+            "name": "孟苇杭",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 4,
+        "time": [
+          24497,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            59,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                59,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            612,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                612,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "AC",
+          "tries": 5,
+          "time": [
+            13996,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                11257,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                11569,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                12340,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                13447,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                13996,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            5030,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                5030,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "RJ",
+          "tries": 1,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                17638,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "RJ",
+          "tries": 2,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                16577,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                16782,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "RJ",
+          "tries": 1,
+          "solutions": [
+            {
+              "result": "TLE",
+              "time": [
+                17685,
+                "s"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015381",
+        "name": {
+          "zh-CN": "签到就是胜利",
+          "en-US": "Signing in is win",
+          "fallback": "签到就是胜利"
+        },
+        "organization": "新疆大学",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "刘龙羽"
+          },
+          {
+            "name": "陈胤良"
+          },
+          {
+            "name": "杨昱泽"
+          },
+          {
+            "name": "刘浩然",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 4,
+        "time": [
+          27152,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            58,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                58,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            532,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                532,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "AC",
+          "tries": 3,
+          "time": [
+            13875,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                13534,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                13674,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                13875,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 3,
+          "time": [
+            7887,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "TLE",
+              "time": [
+                7360,
+                "s"
+              ]
+            },
+            {
+              "result": "TLE",
+              "time": [
+                7635,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                7887,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015360",
+        "name": {
+          "zh-CN": "牛魔队",
+          "en-US": "BullDemon",
+          "fallback": "牛魔队"
+        },
+        "organization": "石河子大学",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "宁东强"
+          },
+          {
+            "name": "刘一庆"
+          },
+          {
+            "name": "韩昊宇"
+          },
+          {
+            "name": "郑瑶",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 4,
+        "time": [
+          37399,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            139,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                139,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            567,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                567,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "AC",
+          "tries": 3,
+          "time": [
+            12790,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                6552,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                7663,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                12790,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 5,
+          "time": [
+            16703,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "TLE",
+              "time": [
+                14893,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                15630,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                16154,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                16331,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                16703,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015397",
+        "name": {
+          "zh-CN": "奶蛙比奶龙可爱",
+          "en-US": "Naiwa is cuter than Nailong",
+          "fallback": "奶蛙比奶龙可爱"
+        },
+        "organization": "新疆大学",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "刘子铭"
+          },
+          {
+            "name": "陈家诚"
+          },
+          {
+            "name": "李泽宋"
+          },
+          {
+            "name": "萨塔尔衣克买提",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 4,
+        "time": [
+          42599,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            9,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                9,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            226,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                226,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "AC",
+          "tries": 3,
+          "time": [
+            16136,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                8482,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                8683,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                16136,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 8,
+          "time": [
+            15428,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                1351,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                1492,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                4973,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                13862,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                14140,
+                "s"
+              ]
+            },
+            {
+              "result": "TLE",
+              "time": [
+                15253,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                15400,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                15428,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015394",
+        "name": {
+          "zh-CN": "飞出迷楼",
+          "en-US": "Out of the Labyrinth",
+          "fallback": "飞出迷楼"
+        },
+        "organization": "新疆大学",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "胡晗"
+          },
+          {
+            "name": "张宵硕"
+          },
+          {
+            "name": "张庆桢"
+          },
+          {
+            "name": "萨塔尔衣克买提",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 3,
+        "time": [
+          5111,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            83,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                83,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            252,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                252,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            4776,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                4776,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "RJ",
+          "tries": 3,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                9182,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                9707,
+                "s"
+              ]
+            },
+            {
+              "result": "TLE",
+              "time": [
+                15336,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "RJ",
+          "tries": 1,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                17963,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015409",
+        "name": {
+          "zh-CN": "起个名字",
+          "en-US": "Just Name It",
+          "fallback": "起个名字"
+        },
+        "organization": "中国石油大学（北京）克拉玛依校区",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "张铭洋"
+          },
+          {
+            "name": "刘星"
+          },
+          {
+            "name": "郭一坤"
+          },
+          {
+            "name": "柴亚辉",
+            "role": "coach"
+          },
+          {
+            "name": "贾志洋",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 3,
+        "time": [
+          6103,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            142,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                142,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            579,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                579,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "RJ",
+          "tries": 1,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                17506,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 2,
+          "time": [
+            4182,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                4058,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                4182,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "RJ",
+          "tries": 1,
+          "solutions": [
+            {
+              "result": "RTE",
+              "time": [
+                9226,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015385",
+        "name": {
+          "zh-CN": "无敌之亮",
+          "en-US": "Invincible brightness",
+          "fallback": "无敌之亮"
+        },
+        "organization": "新疆大学",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "高亮"
+          },
+          {
+            "name": "孙晨翔"
+          },
+          {
+            "name": "忽曜琦"
+          },
+          {
+            "name": "刘浩然",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 3,
+        "time": [
+          6620,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "FB",
+          "tries": 1,
+          "time": [
+            6,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "FB",
+              "time": [
+                6,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            413,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                413,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "RJ",
+          "tries": 7,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                9473,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                11449,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                12126,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                15393,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                15561,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                16845,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17300,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 3,
+          "time": [
+            3801,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                3633,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                3707,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                3801,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015357",
+        "name": {
+          "zh-CN": "橘曦.t",
+          "en-US": "JuXi.t",
+          "fallback": "橘曦.t"
+        },
+        "organization": "石河子大学",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "唐卓迪东"
+          },
+          {
+            "name": "黄尹澄"
+          },
+          {
+            "name": "韩名扬"
+          },
+          {
+            "name": "郑瑶",
+            "role": "coach"
+          },
+          {
+            "name": "任吉财",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 3,
+        "time": [
+          7183,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            9,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                9,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            232,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                232,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "AC",
+          "tries": 3,
+          "time": [
+            4542,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                3804,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                4099,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                4542,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "RJ",
+          "tries": 14,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                9452,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                9710,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                10937,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                12425,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                14989,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                15177,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17148,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17238,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17480,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17485,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17500,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17785,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17919,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17953,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015387",
+        "name": {
+          "zh-CN": "恒驰",
+          "en-US": "Relentless",
+          "fallback": "恒驰"
+        },
+        "organization": "新疆大学",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "刘齐婕"
+          },
+          {
+            "name": "付启民"
+          },
+          {
+            "name": "董展言"
+          },
+          {
+            "name": "刘浩然",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 3,
+        "time": [
+          7528,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            135,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                135,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            1574,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                1574,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "RJ",
+          "tries": 1,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                16982,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            5819,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                5819,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "RJ",
+          "tries": 1,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                17535,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015370",
+        "name": "omega",
+        "organization": "石河子大学",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "唐易泽"
+          },
+          {
+            "name": "王贞"
+          },
+          {
+            "name": "李文宇"
+          },
+          {
+            "name": "张丽",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 3,
+        "time": [
+          9184,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            65,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                65,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            264,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                264,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "RJ",
+          "tries": 1,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                14517,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            8855,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                8855,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015361",
+        "name": {
+          "zh-CN": "234队",
+          "en-US": "234 team",
+          "fallback": "234队"
+        },
+        "organization": "石河子大学",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "林汉羽"
+          },
+          {
+            "name": "李冰海"
+          },
+          {
+            "name": "覃行健"
+          },
+          {
+            "name": "郑瑶",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 3,
+        "time": [
+          9520,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            105,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                105,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            350,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                350,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "RJ",
+          "tries": 2,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                3974,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                16433,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 3,
+          "time": [
+            6665,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "TLE",
+              "time": [
+                6562,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                6649,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                6665,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "RJ",
+          "tries": 1,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                10953,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "RJ",
+          "tries": 2,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                14333,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                16756,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015407",
+        "name": "ACCEPTION 3,2,1",
+        "organization": "中国石油大学（北京）克拉玛依校区",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "姜文丞"
+          },
+          {
+            "name": "张楚函"
+          },
+          {
+            "name": "吕知恩"
+          },
+          {
+            "name": "柴亚辉",
+            "role": "coach"
+          },
+          {
+            "name": "贾志洋",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 3,
+        "time": [
+          11233,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            173,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                173,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            691,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                691,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            10369,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                10369,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "RJ",
+          "tries": 8,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                9013,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                14179,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                15664,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                15734,
+                "s"
+              ]
+            },
+            {
+              "result": "TLE",
+              "time": [
+                16296,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                16613,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                16699,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17106,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "RJ",
+          "tries": 5,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                15548,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                16905,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17699,
+                "s"
+              ]
+            },
+            {
+              "result": "RTE",
+              "time": [
+                17834,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17843,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015406",
+        "name": {
+          "zh-CN": "三分钟一WA巨爽巨解压队",
+          "en-US": "One WA Every 3 Minutes Super Chill",
+          "fallback": "三分钟一WA巨爽巨解压队"
+        },
+        "organization": "中国石油大学（北京）克拉玛依校区",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "张毅哲"
+          },
+          {
+            "name": "王孜旭"
+          },
+          {
+            "name": "张涵梦"
+          },
+          {
+            "name": "柴亚辉",
+            "role": "coach"
+          },
+          {
+            "name": "贾志洋",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 3,
+        "time": [
+          17683,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            30,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                30,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            616,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                616,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "AC",
+          "tries": 2,
+          "time": [
+            15837,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                12704,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                15837,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "RJ",
+          "tries": 4,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                15479,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                16634,
+                "s"
+              ]
+            },
+            {
+              "result": "RTE",
+              "time": [
+                17535,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17563,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015358",
+        "name": {
+          "zh-CN": "wa2一定要快",
+          "en-US": "wa2 need fast",
+          "fallback": "wa2一定要快"
+        },
+        "organization": "石河子大学",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "张敏讷"
+          },
+          {
+            "name": "周鹏程"
+          },
+          {
+            "name": "陈昱达"
+          },
+          {
+            "name": "郑瑶",
+            "role": "coach"
+          },
+          {
+            "name": "任吉财",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 3,
+        "time": [
+          17922,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "FB",
+          "tries": 1,
+          "time": [
+            6,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "FB",
+              "time": [
+                6,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            399,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                399,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "AC",
+          "tries": 2,
+          "time": [
+            16317,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                16136,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                16317,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "RJ",
+          "tries": 3,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                17349,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17408,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17460,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015413",
+        "name": {
+          "zh-CN": "届不到的AC、届到了",
+          "en-US": "Unreachable AC Has Arrived",
+          "fallback": "届不到的AC、届到了"
+        },
+        "organization": "中国石油大学（北京）克拉玛依校区",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "孙诠羽"
+          },
+          {
+            "name": "刘东升"
+          },
+          {
+            "name": "王悦辛"
+          },
+          {
+            "name": "柴亚辉",
+            "role": "coach"
+          },
+          {
+            "name": "贾志洋",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 3,
+        "time": [
+          18064,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            88,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                88,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            299,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                299,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "AC",
+          "tries": 3,
+          "time": [
+            15277,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                14568,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                14940,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                15277,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "RJ",
+          "tries": 13,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                4863,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                5113,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                5472,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17046,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17131,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17497,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17508,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17571,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17688,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17886,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17923,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17947,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17988,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015380",
+        "name": {
+          "zh-CN": "智思共振",
+          "en-US": "MindEcho",
+          "fallback": "智思共振"
+        },
+        "organization": "新疆大学",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "李昱均"
+          },
+          {
+            "name": "李高翔"
+          },
+          {
+            "name": "刘健"
+          },
+          {
+            "name": "刘浩然",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 3,
+        "time": [
+          18289,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            119,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                119,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            334,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                334,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "RJ",
+          "tries": 4,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                17345,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17673,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17925,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17990,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 4,
+          "time": [
+            14236,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                11279,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                11474,
+                "s"
+              ]
+            },
+            {
+              "result": "TLE",
+              "time": [
+                14046,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                14236,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015410",
+        "name": {
+          "zh-CN": "一码平川队",
+          "en-US": "One Code, Smooth Sailing",
+          "fallback": "一码平川队"
+        },
+        "organization": "中国石油大学（北京）克拉玛依校区",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "郭毅婷"
+          },
+          {
+            "name": "胡志鑫"
+          },
+          {
+            "name": "孙权"
+          },
+          {
+            "name": "柴亚辉",
+            "role": "coach"
+          },
+          {
+            "name": "贾志洋",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 3,
+        "time": [
+          20055,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            58,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                58,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            434,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                434,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "AC",
+          "tries": 4,
+          "time": [
+            15963,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                5291,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                6470,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                7012,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                15963,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "RJ",
+          "tries": 1,
+          "solutions": [
+            {
+              "result": "RTE",
+              "time": [
+                17909,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015359",
+        "name": {
+          "zh-CN": "熙熙攘攘我们的暴力超时算法2",
+          "en-US": "Bustling: Our Brute-Force TLE Algorithm2",
+          "fallback": "熙熙攘攘我们的暴力超时算法2"
+        },
+        "organization": "石河子大学",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "江锋"
+          },
+          {
+            "name": "陈宇轩"
+          },
+          {
+            "name": "吴彦涵"
+          },
+          {
+            "name": "郑瑶",
+            "role": "coach"
+          },
+          {
+            "name": "任吉财",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 3,
+        "time": [
+          20197,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            780,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                780,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            1277,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                1277,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "AC",
+          "tries": 5,
+          "time": [
+            13340,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                7560,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                8205,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                9720,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                13091,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                13340,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "RJ",
+          "tries": 1,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                602,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "RJ",
+          "tries": 1,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                17781,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015376",
+        "name": {
+          "zh-CN": "棒棒队",
+          "en-US": "Bangbang Team",
+          "fallback": "棒棒队"
+        },
+        "organization": "新疆大学",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "唐成思"
+          },
+          {
+            "name": "郑宝旋"
+          },
+          {
+            "name": "刘浩然",
+            "role": "coach"
+          }
+        ],
+        "markers": [
+          "female"
+        ]
+      },
+      "score": {
+        "value": 3,
+        "time": [
+          22107,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            133,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                133,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 2,
+          "time": [
+            352,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                344,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                352,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "RJ",
+          "tries": 2,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                8727,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17977,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 5,
+          "time": [
+            15622,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                9695,
+                "s"
+              ]
+            },
+            {
+              "result": "TLE",
+              "time": [
+                10013,
+                "s"
+              ]
+            },
+            {
+              "result": "TLE",
+              "time": [
+                11042,
+                "s"
+              ]
+            },
+            {
+              "result": "TLE",
+              "time": [
+                13257,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                15622,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015405",
+        "name": {
+          "zh-CN": "诶我不是在打蓝桥杯吗",
+          "en-US": "Wait Arent I In Lanqiao Cup",
+          "fallback": "诶我不是在打蓝桥杯吗"
+        },
+        "organization": "中国石油大学（北京）克拉玛依校区",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "周子琰"
+          },
+          {
+            "name": "陶依雪"
+          },
+          {
+            "name": "邹珺雯"
+          },
+          {
+            "name": "柴亚辉",
+            "role": "coach"
+          },
+          {
+            "name": "贾志洋",
+            "role": "coach"
+          }
+        ],
+        "markers": [
+          "female"
+        ]
+      },
+      "score": {
+        "value": 3,
+        "time": [
+          23612,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            1054,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                1054,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            575,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                575,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "AC",
+          "tries": 5,
+          "time": [
+            17183,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "RTE",
+              "time": [
+                10784,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                13057,
+                "s"
+              ]
+            },
+            {
+              "result": "TLE",
+              "time": [
+                13161,
+                "s"
+              ]
+            },
+            {
+              "result": "TLE",
+              "time": [
+                14255,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                17183,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015391",
+        "name": {
+          "zh-CN": "为美好的世界献上炎拳",
+          "en-US": "Offering Flaming Fist to a Better World",
+          "fallback": "为美好的世界献上炎拳"
+        },
+        "organization": "新疆大学",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "熊奕琪"
+          },
+          {
+            "name": "吴与伦"
+          },
+          {
+            "name": "龙思行"
+          },
+          {
+            "name": "萨塔尔衣克买提",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 3,
+        "time": [
+          24383,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            86,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                86,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                95,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            450,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                450,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "AC",
+          "tries": 6,
+          "time": [
+            17847,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                17012,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17120,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17146,
+                "s"
+              ]
+            },
+            {
+              "result": "CE",
+              "time": [
+                17200,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17217,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17247,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                17847,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015379",
+        "name": {
+          "zh-CN": "压栈等AC",
+          "en-US": "PushStackAC",
+          "fallback": "压栈等AC"
+        },
+        "organization": "新疆大学",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "王嘉旭"
+          },
+          {
+            "name": "刘航诚"
+          },
+          {
+            "name": "刘梦瑶"
+          },
+          {
+            "name": "刘浩然",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 2,
+        "time": [
+          347,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            49,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                49,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            298,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                298,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "RJ",
+          "tries": 1,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                17861,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "RJ",
+          "tries": 2,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                2953,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17875,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015403",
+        "name": {
+          "zh-CN": "虚伪的TA",
+          "en-US": "TwoFaceTA",
+          "fallback": "虚伪的TA"
+        },
+        "organization": "伊犁师范大学",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "张嘉轩"
+          },
+          {
+            "name": "王粲齐"
+          },
+          {
+            "name": "高培淇"
+          },
+          {
+            "name": "苗志轩",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 2,
+        "time": [
+          463,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            11,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                11,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            452,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                452,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "RJ",
+          "tries": 2,
+          "solutions": [
+            {
+              "result": "CE",
+              "time": [
+                6069,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                7111,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                15767,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "RJ",
+          "tries": 7,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                13992,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                14213,
+                "s"
+              ]
+            },
+            {
+              "result": "TLE",
+              "time": [
+                14361,
+                "s"
+              ]
+            },
+            {
+              "result": "TLE",
+              "time": [
+                14439,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                14963,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                15000,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                15264,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015402",
+        "name": {
+          "zh-CN": "小蘑菇",
+          "en-US": "Cute Button Mushrooms",
+          "fallback": "小蘑菇"
+        },
+        "organization": "新疆政法学院",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "程颐年"
+          },
+          {
+            "name": "杨雅茜"
+          },
+          {
+            "name": "张东坡",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 2,
+        "time": [
+          512,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            76,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                76,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            436,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                436,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "RJ",
+          "tries": 4,
+          "solutions": [
+            {
+              "result": "RTE",
+              "time": [
+                7499,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                7552,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                7665,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                10655,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015396",
+        "name": {
+          "zh-CN": "三条区的自我修养",
+          "en-US": "The self-cultivation of three maggots",
+          "fallback": "三条区的自我修养"
+        },
+        "organization": "新疆大学",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "罗晓锋"
+          },
+          {
+            "name": "尹罗彪"
+          },
+          {
+            "name": "陈古善"
+          },
+          {
+            "name": "萨塔尔衣克买提",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 2,
+        "time": [
+          644,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            159,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                159,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            485,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                485,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "RJ",
+          "tries": 6,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                9413,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                10098,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                10843,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                11494,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                12738,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17786,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "RJ",
+          "tries": 4,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                11755,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                12347,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                15396,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                15420,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "RJ",
+          "tries": 1,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                11475,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015383",
+        "name": {
+          "zh-CN": "心照不宣",
+          "en-US": "Tacit",
+          "fallback": "心照不宣"
+        },
+        "organization": "新疆大学",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "王腾跃"
+          },
+          {
+            "name": "宫皓程"
+          },
+          {
+            "name": "许健豪"
+          },
+          {
+            "name": "刘浩然",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 2,
+        "time": [
+          670,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            72,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                72,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            598,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                598,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "RJ",
+          "tries": 1,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                17906,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "RJ",
+          "tries": 4,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                4741,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                15468,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                15498,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17806,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015404",
+        "name": {
+          "zh-CN": "学习通职业选手队",
+          "en-US": "Xuexitong Pro Players",
+          "fallback": "学习通职业选手队"
+        },
+        "organization": "中国石油大学（北京）克拉玛依校区",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "晏丹青"
+          },
+          {
+            "name": "周钊阳"
+          },
+          {
+            "name": "郑铂文"
+          },
+          {
+            "name": "柴亚辉",
+            "role": "coach"
+          },
+          {
+            "name": "贾志洋",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 2,
+        "time": [
+          810,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            153,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                153,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            657,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                657,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "RJ",
+          "tries": 1,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                5206,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015408",
+        "name": {
+          "zh-CN": "匿名",
+          "en-US": "Anonymous Team",
+          "fallback": "匿名"
+        },
+        "organization": "中国石油大学（北京）克拉玛依校区",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "谢承洋"
+          },
+          {
+            "name": "陈伟昊"
+          },
+          {
+            "name": "王皓轩"
+          },
+          {
+            "name": "柴亚辉",
+            "role": "coach"
+          },
+          {
+            "name": "贾志洋",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 2,
+        "time": [
+          881,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            162,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                162,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            719,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                719,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "RJ",
+          "tries": 1,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                15802,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "RJ",
+          "tries": 4,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                4862,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                4984,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                5245,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                6131,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015373",
+        "name": {
+          "zh-CN": "阿哈写啥都队",
+          "en-US": "AHA Is Right",
+          "fallback": "阿哈写啥都队"
+        },
+        "organization": "石河子大学",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "张国栋"
+          },
+          {
+            "name": "吴嘉轩"
+          },
+          {
+            "name": "王帅"
+          },
+          {
+            "name": "张丽",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 2,
+        "time": [
+          889,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            138,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                138,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            751,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                751,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "RJ",
+          "tries": 8,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                7958,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                9992,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                10192,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                10268,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                13766,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                13929,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                14974,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                15860,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "RJ",
+          "tries": 1,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                15368,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015369",
+        "name": {
+          "zh-CN": "码农队",
+          "en-US": "Coder Team",
+          "fallback": "码农队"
+        },
+        "organization": "石河子大学",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "冯有维"
+          },
+          {
+            "name": "张开运"
+          },
+          {
+            "name": "汪康"
+          },
+          {
+            "name": "朱东芹",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 2,
+        "time": [
+          926,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            217,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "CE",
+              "time": [
+                199,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                217,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            709,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                709,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "RJ",
+          "tries": 2,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                15102,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                15257,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "RJ",
+          "tries": 16,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                4979,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                5468,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                5518,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                5553,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                5874,
+                "s"
+              ]
+            },
+            {
+              "result": "TLE",
+              "time": [
+                6506,
+                "s"
+              ]
+            },
+            {
+              "result": "TLE",
+              "time": [
+                6673,
+                "s"
+              ]
+            },
+            {
+              "result": "TLE",
+              "time": [
+                6698,
+                "s"
+              ]
+            },
+            {
+              "result": "TLE",
+              "time": [
+                6826,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                7417,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                7455,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                7492,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                7673,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                8781,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                8955,
+                "s"
+              ]
+            },
+            {
+              "result": "TLE",
+              "time": [
+                17352,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "RJ",
+          "tries": 1,
+          "solutions": [
+            {
+              "result": "RTE",
+              "time": [
+                17190,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015395",
+        "name": {
+          "zh-CN": "蹦吧蹦吧",
+          "en-US": "BoomBoom",
+          "fallback": "蹦吧蹦吧"
+        },
+        "organization": "新疆大学",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "贾鹏飞"
+          },
+          {
+            "name": "谭紫晴"
+          },
+          {
+            "name": "李泽辉"
+          },
+          {
+            "name": "萨塔尔衣克买提",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 2,
+        "time": [
+          930,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            288,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                288,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            642,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                642,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "RJ",
+          "tries": 5,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                10166,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                12143,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                13702,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                14931,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17988,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015382",
+        "name": {
+          "zh-CN": "菲菲菲菲常美丽的巨兔12138",
+          "en-US": "Crazy Rabbit",
+          "fallback": "菲菲菲菲常美丽的巨兔12138"
+        },
+        "organization": "新疆大学",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "阚智浩"
+          },
+          {
+            "name": "刘佳恒"
+          },
+          {
+            "name": "魏梦惠"
+          },
+          {
+            "name": "刘浩然",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 2,
+        "time": [
+          983,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            72,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                72,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            911,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                911,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "RJ",
+          "tries": 2,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                7234,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                7677,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015378",
+        "name": {
+          "zh-CN": "优先排队友",
+          "en-US": "priority_teammate",
+          "fallback": "优先排队友"
+        },
+        "organization": "新疆大学",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "廖林峰"
+          },
+          {
+            "name": "应昊"
+          },
+          {
+            "name": "张进宝"
+          },
+          {
+            "name": "刘浩然",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 2,
+        "time": [
+          1058,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            170,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                170,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            888,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                888,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "RJ",
+          "tries": 2,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                13543,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                13822,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015367",
+        "name": {
+          "zh-CN": "OK就队",
+          "en-US": "OK Set",
+          "fallback": "OK就队"
+        },
+        "organization": "石河子大学",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "洪仁康"
+          },
+          {
+            "name": "李沱澳"
+          },
+          {
+            "name": "罗舒涵"
+          },
+          {
+            "name": "朱东芹",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 2,
+        "time": [
+          1073,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            114,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                114,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            959,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                959,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015392",
+        "name": "kskbl",
+        "organization": "新疆大学",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "付瑞奇"
+          },
+          {
+            "name": "江杭屿"
+          },
+          {
+            "name": "王威程"
+          },
+          {
+            "name": "萨塔尔衣克买提",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 2,
+        "time": [
+          1192,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            177,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                177,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                180,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            1015,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                1015,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "RJ",
+          "tries": 2,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                10819,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                11329,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "RJ",
+          "tries": 1,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                7418,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015354",
+        "name": {
+          "zh-CN": "深藏Blue",
+          "en-US": "Hidden Blue",
+          "fallback": "深藏Blue"
+        },
+        "organization": "昌吉学院",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "李沛隆"
+          },
+          {
+            "name": "尚登硕"
+          },
+          {
+            "name": "王兆宇"
+          },
+          {
+            "name": "仇岗",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 2,
+        "time": [
+          1287,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            717,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                717,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            570,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                570,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "RJ",
+          "tries": 7,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                7671,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                9173,
+                "s"
+              ]
+            },
+            {
+              "result": "TLE",
+              "time": [
+                16122,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                16617,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                16954,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17510,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17534,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015364",
+        "name": {
+          "zh-CN": "别ban我豆包",
+          "en-US": "Spare My Doubao",
+          "fallback": "别ban我豆包"
+        },
+        "organization": "石河子大学",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "石铭伟"
+          },
+          {
+            "name": "姚浩林"
+          },
+          {
+            "name": "肖力瑞"
+          },
+          {
+            "name": "郑煜辰",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 2,
+        "time": [
+          1435,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            186,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                186,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            1249,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                1249,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "RJ",
+          "tries": 1,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                13486,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "RJ",
+          "tries": 11,
+          "solutions": [
+            {
+              "result": "TLE",
+              "time": [
+                7043,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                8482,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                10552,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17354,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17798,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17820,
+                "s"
+              ]
+            },
+            {
+              "result": "CE",
+              "time": [
+                17887,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17909,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17950,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17955,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17959,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17983,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015371",
+        "name": {
+          "zh-CN": "可是我觉得很神圣啊",
+          "en-US": "But i think it is very sacred",
+          "fallback": "可是我觉得很神圣啊"
+        },
+        "organization": "石河子大学",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "陆聪"
+          },
+          {
+            "name": "朱语杭"
+          },
+          {
+            "name": "史佳璇"
+          },
+          {
+            "name": "张丽",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 2,
+        "time": [
+          1662,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 2,
+          "time": [
+            114,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                87,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                114,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            348,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                348,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "RJ",
+          "tries": 4,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                15721,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                16991,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17219,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17838,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "RJ",
+          "tries": 3,
+          "solutions": [
+            {
+              "result": "TLE",
+              "time": [
+                13013,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                13324,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                15609,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015372",
+        "name": {
+          "zh-CN": "有分就行队",
+          "en-US": "more than 0 is ok",
+          "fallback": "有分就行队"
+        },
+        "organization": "石河子大学",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "张志国"
+          },
+          {
+            "name": "郑昱玺"
+          },
+          {
+            "name": "邱子恒"
+          },
+          {
+            "name": "张丽",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 2,
+        "time": [
+          1697,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            167,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                167,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            1530,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                1530,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "RJ",
+          "tries": 4,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                11486,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                16694,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17257,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                17966,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015412",
+        "name": {
+          "zh-CN": "三个人一起啃面包",
+          "en-US": "Three Bread Munchers",
+          "fallback": "三个人一起啃面包"
+        },
+        "organization": "中国石油大学（北京）克拉玛依校区",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "邓嘉鑫"
+          },
+          {
+            "name": "田佳鑫"
+          },
+          {
+            "name": "王冠勋"
+          },
+          {
+            "name": "柴亚辉",
+            "role": "coach"
+          },
+          {
+            "name": "贾志洋",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 2,
+        "time": [
+          2458,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 2,
+          "time": [
+            127,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                32,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                127,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                16880,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                16884,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                16886,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                16899,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                16904,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                16906,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                16911,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                16912,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                16913,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                16915,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            1131,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                1131,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                17347,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "RJ",
+          "tries": 3,
+          "solutions": [
+            {
+              "result": "TLE",
+              "time": [
+                11871,
+                "s"
+              ]
+            },
+            {
+              "result": "TLE",
+              "time": [
+                12873,
+                "s"
+              ]
+            },
+            {
+              "result": "TLE",
+              "time": [
+                17392,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015368",
+        "name": "DeepSleep",
+        "organization": "石河子大学",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "黄子洋"
+          },
+          {
+            "name": "项子育"
+          },
+          {
+            "name": "王子涵"
+          },
+          {
+            "name": "朱东芹",
+            "role": "coach"
+          }
+        ],
+        "markers": [
+          "female"
+        ]
+      },
+      "score": {
+        "value": 2,
+        "time": [
+          3005,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            180,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                180,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            2825,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                2825,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015411",
+        "name": {
+          "zh-CN": "名字什么的随便吧",
+          "en-US": "Whatever Name Works",
+          "fallback": "名字什么的随便吧"
+        },
+        "organization": "中国石油大学（北京）克拉玛依校区",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "崔宇航"
+          },
+          {
+            "name": "陈睿"
+          },
+          {
+            "name": "谭宇涵"
+          },
+          {
+            "name": "柴亚辉",
+            "role": "coach"
+          },
+          {
+            "name": "贾志洋",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 2,
+        "time": [
+          3300,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            590,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "CE",
+              "time": [
+                404,
+                "s"
+              ]
+            },
+            {
+              "result": "CE",
+              "time": [
+                416,
+                "s"
+              ]
+            },
+            {
+              "result": "CE",
+              "time": [
+                451,
+                "s"
+              ]
+            },
+            {
+              "result": "CE",
+              "time": [
+                476,
+                "s"
+              ]
+            },
+            {
+              "result": "CE",
+              "time": [
+                490,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                590,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            2710,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "CE",
+              "time": [
+                2059,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                2710,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "RJ",
+          "tries": 1,
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                17191,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015384",
+        "name": {
+          "zh-CN": "滚木",
+          "en-US": "sixseven",
+          "fallback": "滚木"
+        },
+        "organization": "新疆大学",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "沈益天"
+          },
+          {
+            "name": "齐晨博"
+          },
+          {
+            "name": "刘浩然",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 2,
+        "time": [
+          3623,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 2,
+          "time": [
+            186,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                143,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                186,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 2,
+          "time": [
+            1037,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                441,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                1037,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": "RJ",
+          "tries": 1,
+          "solutions": [
+            {
+              "result": "CE",
+              "time": [
+                5381,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                5873,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015400",
+        "name": {
+          "zh-CN": "二进制绿洲队",
+          "en-US": "Binary Oases Game",
+          "fallback": "二进制绿洲队"
+        },
+        "organization": "新疆工程学院",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "张睿刚"
+          },
+          {
+            "name": "周文"
+          },
+          {
+            "name": "赵梦德"
+          },
+          {
+            "name": "孟苇杭",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 2,
+        "time": [
+          10009,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            207,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                207,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 3,
+          "time": [
+            7402,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                6188,
+                "s"
+              ]
+            },
+            {
+              "result": "WA",
+              "time": [
+                6546,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                7402,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        }
+      ]
+    },
+    {
+      "user": {
+        "id": "1030015363",
+        "name": {
+          "zh-CN": "把分给我",
+          "en-US": "Seize the score",
+          "fallback": "把分给我"
+        },
+        "organization": "石河子大学",
+        "official": true,
+        "teamMembers": [
+          {
+            "name": "王佑佳"
+          },
+          {
+            "name": "杨云帆"
+          },
+          {
+            "name": "高诗晴"
+          },
+          {
+            "name": "郑煜辰",
+            "role": "coach"
+          }
+        ]
+      },
+      "score": {
+        "value": 2,
+        "time": [
+          15299,
+          "s"
+        ]
+      },
+      "statuses": [
+        {
+          "result": "AC",
+          "tries": 1,
+          "time": [
+            130,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "AC",
+              "time": [
+                130,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": "AC",
+          "tries": 2,
+          "time": [
+            13969,
+            "s"
+          ],
+          "solutions": [
+            {
+              "result": "WA",
+              "time": [
+                8413,
+                "s"
+              ]
+            },
+            {
+              "result": "AC",
+              "time": [
+                13969,
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        },
+        {
+          "result": null
+        }
+      ]
+    }
+  ]
+}

@@ -1332,9 +1332,12 @@ root:
         - path: xj
           name: 新疆区赛
           children:
+            - path: xjccpc2026
+              format: srk.json
+              name: 2026-11-29 2026 CCPC
             - path: xjcpc2026
               format: srk.json
-              name: 2026-04-25 2026
+              name: 2026-04-25 2026 ICPC
             - path: xjcpc2025
               format: srk.json
               name: 2025-05-17 2025
