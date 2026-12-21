@@ -1,0 +1,30 @@
+name: Nanchang COS smoke
+on:
+  push:
+    branches: [test/nanchang-assets]
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --omit=dev --ignore-scripts
+      - run: ./node_modules/.bin/srk validate smoke/icpc2026nanchang-test.srk.json
+      - name: Archive test alias and verify manifest reuse
+        env:
+          COS_SECRET_ID: ${{ secrets.COS_SECRET_ID }}
+          COS_SECRET_KEY: ${{ secrets.COS_SECRET_KEY }}
+          COS_BUCKET: ${{ secrets.COS_BUCKET }}
+          COS_REGION: ${{ secrets.COS_REGION }}
+        run: |
+          node -e "require('node:assert/strict').deepEqual(Object.keys(require('./scripts/parse').parseConfig('smoke').fileMap), ['icpc2026nanchang-test'])"
+          npm run download-assets -- smoke
+          npm run download-assets -- smoke | tee "$RUNNER_TEMP/reuse.log"
+          grep -F 'total: 246, uploaded: 0, failed: 0' "$RUNNER_TEMP/reuse.log"

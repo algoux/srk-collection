@@ -1,0 +1,5 @@
+root:
+  children:
+    - path: icpc2026nanchang-test
+      format: srk.json
+      name: Nanchang COS smoke
