@@ -57,8 +57,13 @@ function sourceURL(contest, asset) {
 async function download(url) {
   for (let attempt = 0; ; attempt++) {
     try {
-      const res = await fetch(url, { signal: AbortSignal.timeout(30000), redirect: 'error' });
-      if (!res.ok) throw new Error('HTTP ' + res.status);
+      // Hosted runners can take longer than 30s even for small XCPCIO logos.
+      const signal = AbortSignal.timeout(30000 * 2 ** attempt);
+      const res = await fetch(url, { signal, redirect: 'error' });
+      if (!res.ok) {
+        await res.body?.cancel();
+        throw new Error('HTTP ' + res.status);
+      }
       const chunks = [];
       let size = 0;
       for await (const chunk of res.body) {
