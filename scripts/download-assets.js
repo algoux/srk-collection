@@ -29,12 +29,17 @@ function references(srk) {
   return [...refs];
 }
 
+// Only the new spidercraft export opts into automatic archiving. Earlier SRKs
+// may link to the same board while using manually uploaded, unrelated filenames.
+function archiveSource(contest) {
+  return contest.refLinks?.find((item) => item.title === 'XCPCIO')?.link;
+}
+
 // Inverse of spidercraft's xcpcio-assets.ts. Never fetch a user-supplied host.
 function sourceURL(contest, asset) {
-  const link = contest.refLinks?.find((item) =>
-    /^https:\/\/board\.xcpcio\.com\//.test(item.link),
-  )?.link;
-  const base = link && new URL(link).pathname.replace(/\/$/, '');
+  const link = archiveSource(contest);
+  if (!/^https:\/\/board\.xcpcio\.com\//.test(link)) throw new Error('Missing XCPCIO contest path');
+  const base = new URL(link).pathname.replace(/\/$/, '');
   if (!base || !/^(\/[\w-][\w.-]*)+$/.test(base)) throw new Error('Missing XCPCIO contest path');
   const file = asset.slice('assets/'.length);
   const org = /^organization-([\w-]+)-(logo\.[\w.-]+)$/.exec(file);
@@ -73,7 +78,7 @@ function storage() {
   const { COS_SECRET_ID, COS_SECRET_KEY, COS_BUCKET: Bucket, COS_REGION: Region } = process.env;
   if (!COS_SECRET_ID || !COS_SECRET_KEY || !Bucket || !Region)
     throw new Error('Missing COS configuration');
-  const cos = new COS({ SecretId: COS_SECRET_ID, SecretKey: COS_SECRET_KEY });
+  const cos = new COS({ SecretId: COS_SECRET_ID, SecretKey: COS_SECRET_KEY, Timeout: 90000 });
   return {
     async read(Key) {
       try {
@@ -91,10 +96,21 @@ function storage() {
   };
 }
 
+async function validateImageAndUpload(store, key, body) {
+  const image = sharp(body, { limitInputPixels: 32000000, failOn: 'warning' });
+  const { format } = await image.metadata();
+  const ext = path.extname(key).slice(1).toLowerCase().replace(/^jpg$/, 'jpeg');
+  if (format !== (ext === 'avif' ? 'heif' : ext)) throw new Error('Image format mismatch');
+  // Force decoding to detect truncated files, then store the original bytes.
+  await image.resize(1, 1).toBuffer();
+  await store.put(key, body, 'image/' + ext);
+}
+
 async function archive(alias, srk, store, fetchImage = download) {
   if (!/^[\w-][\w.-]*$/.test(alias)) throw new Error('Invalid alias');
   const refs = references(srk);
   if (!refs.length) return;
+  store ??= storage();
   const prefix = 'srk-storage/' + alias + '/';
   const key = prefix + 'manifest.json';
   const manifest = await store.read(key);
@@ -105,34 +121,42 @@ async function archive(alias, srk, store, fetchImage = download) {
     Array.isArray(manifest.assets)
   )
     throw new Error('Invalid manifest for ' + alias);
-  const queue = new PQueue({ concurrency: 5 });
+  const queue = new PQueue({ concurrency: 8 });
+  const pending = refs.filter((asset) => {
+    const saved = manifest.assets[asset];
+    return !(saved?.size > 0 && /^[a-f0-9]{64}$/.test(saved.sha256));
+  });
   let uploaded = 0;
-  const results = await Promise.allSettled(
-    refs.map((asset) =>
-      queue.add(async () => {
-        const saved = manifest.assets[asset];
-        if (saved?.size > 0 && /^[a-f0-9]{64}$/.test(saved.sha256)) return;
-        const body = await fetchImage(sourceURL(srk.contest, asset));
-        const image = sharp(body, { limitInputPixels: 32000000, failOn: 'warning' });
-        const { format } = await image.metadata();
-        const ext = path.extname(asset).slice(1).toLowerCase().replace(/^jpg$/, 'jpeg');
-        if (format !== (ext === 'avif' ? 'heif' : ext))
-          throw new Error('Image format mismatch: ' + asset);
-        await image.resize(1, 1).toBuffer();
-        await store.put(prefix + asset, body, 'image/' + ext);
-        manifest.assets[asset] = {
-          sha256: createHash('sha256').update(body).digest('hex'),
-          size: body.length,
-          uploadedAt: new Date().toISOString(),
-        };
-        uploaded++;
-      }),
-    ),
-  );
-  if (uploaded) await store.put(key, Buffer.from(JSON.stringify(manifest)), 'application/json');
-  const failures = results.filter((result) => result.status === 'rejected');
-  console.log(alias, { total: refs.length, uploaded, failed: failures.length });
-  if (failures.length) throw new Error('Asset archive failed: ' + failures[0].reason.message);
+  // Persist each batch before starting the next one. A cancelled CI job can
+  // resume without fetching every image again or racing manifest writes.
+  const batchSize = 40;
+  for (let offset = 0; offset < pending.length; offset += batchSize) {
+    const batch = pending.slice(offset, offset + batchSize);
+    const results = await Promise.allSettled(
+      batch.map((asset) =>
+        queue.add(async () => {
+          const body = await fetchImage(sourceURL(srk.contest, asset));
+          await validateImageAndUpload(store, prefix + asset, body);
+          manifest.assets[asset] = {
+            sha256: createHash('sha256').update(body).digest('hex'),
+            size: body.length,
+            uploadedAt: new Date().toISOString(),
+          };
+        }),
+      ),
+    );
+    const failures = results.flatMap((result, index) =>
+      result.status === 'rejected' ? [batch[index] + ': ' + result.reason.message] : [],
+    );
+    if (batch.length > failures.length) {
+      await store.put(key, Buffer.from(JSON.stringify(manifest)), 'application/json');
+      uploaded += batch.length - failures.length;
+    }
+    console.log(alias, { pending: pending.length, uploaded, failed: failures.length });
+    if (failures.length)
+      throw new Error('Asset archive failed: ' + failures.slice(0, 5).join('\n'));
+  }
+  console.log(alias, { total: refs.length, uploaded, failed: 0 });
 }
 
 async function main(argv) {
@@ -144,11 +168,10 @@ async function main(argv) {
     const filename = fileMap[alias].path;
     if (path.basename(filename, '.srk.json') !== alias) throw new Error('Alias mismatch');
     const srk = JSON.parse(fs.readFileSync(path.join(dir, filename), 'utf8'));
-    if (!srk.contest.refLinks?.some((item) => /^https:\/\/board\.xcpcio\.com\//.test(item.link)))
-      continue;
+    if (archiveSource(srk.contest) === undefined) continue;
     if (options.dryRun) {
       for (const asset of references(srk)) console.log(alias, asset, sourceURL(srk.contest, asset));
-    } else if (references(srk).length) await archive(alias, srk, storage());
+    } else await archive(alias, srk);
   }
 }
 
@@ -158,4 +181,4 @@ if (require.main === module)
     process.exitCode = 1;
   });
 
-module.exports = { archive, references, sourceURL, storage, download };
+module.exports = { archive, references, sourceURL, archiveSource };

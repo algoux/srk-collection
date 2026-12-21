@@ -5,7 +5,7 @@
   "description": "",
   "scripts": {
     "sync": "node scripts/sync.js",
-    "test": "node scripts/sync.test.js",
+    "test": "node scripts/sync.test.js && node --test scripts/download-assets.test.js",
     "download-assets": "node scripts/download-assets.js"
   },
   "repository": {
