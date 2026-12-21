@@ -44,6 +44,14 @@ official/
 - 直接使用我们维护的各类榜单爬虫程序：[spidercraft](https://github.com/algoux/rank-spider/tree/master/spidercraft)
 - 在 [RankLand](https://rl.algoux.cn) 联系我们，我们将很乐意提供协助
 
+#### XCPCIO 图片归档
+
+使用 spidercraft 默认导出时，请保留 `contest.refLinks` 中标题为 `XCPCIO` 的原始榜单链接。这个标题标识新归档流程，历史榜单无需修改。只提交 `<alias>.srk.json` 并登记目录配置，图片使用 `assets/<文件名>`。例如 `assets/organization-30-logo.d73cf1bc.png` 对应比赛目录下的 `organizations/30/logo.d73cf1bc.png`。请保留文件名中的版本号，已归档的同名素材会直接复用。
+
+合入 master 并通过 Validate 后，CI 在发布榜单前从固定的 XCPCIO 数据域名下载图片，校验格式后原样上传到 `srk-storage/<alias>/assets/`。每场比赛的 `manifest.json` 仅保存在 COS。下载、校验或写入失败都会阻止发布，重跑时复用已记录的成功项。
+
+本地可用 `npm run download-assets -- official --changed-from origin/master --changed-to HEAD --dry-run` 查看变更涉及的资源地址。预览不会访问 COS 或下载图片。
+
 ### 方式二：提交 Issue
 
 如果你不熟悉 git 操作，或者只是想提供手头的资料，欢迎提交 [Issue](https://github.com/algoux/srk-collection/issues/new)，我们会尽快回复并完成数据收录和更新。
