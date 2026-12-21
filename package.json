@@ -5,7 +5,8 @@
   "description": "",
   "scripts": {
     "sync": "node scripts/sync.js",
-    "test": "node scripts/sync.test.js"
+    "test": "node scripts/sync.test.js",
+    "download-assets": "node scripts/download-assets.js"
   },
   "repository": {
     "type": "git",
@@ -20,12 +21,14 @@
   "homepage": "https://github.com/algoux/srk-collection#readme",
   "dependencies": {
     "@algoux/standard-ranklist-cli": "^0.3.4",
+    "cos-nodejs-sdk-v5": "^3.0.0",
     "form-data": "^4.0.0",
     "fs-extra": "^11.1.1",
     "got": "^11.8.5",
     "js-yaml": "^4.1.0",
     "md5": "^2.3.0",
-    "p-queue": "^6.6.2"
+    "p-queue": "^6.6.2",
+    "sharp": "^0.34.5"
   },
   "devDependencies": {
     "prettier": "^2.7.1"

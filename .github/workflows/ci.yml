@@ -25,7 +25,7 @@ jobs:
           fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
-          node-version: 16
+          node-version: 22
       - name: Find last successful sync commit
         id: last-success
         uses: actions/github-script@v7
@@ -41,7 +41,14 @@ jobs:
             });
             const previous = runs.find((run) => run.id !== context.runId);
             core.setOutput('sha', previous ? previous.head_sha : '');
-      - run: npm ci --production
+      - run: npm ci --omit=dev --ignore-scripts
+      - name: Archive XCPCIO assets
+        run: npm run download-assets -- official --changed-from "${{ steps.last-success.outputs.sha }}" --changed-to "${{ github.event.workflow_run.head_sha }}"
+        env:
+          COS_SECRET_ID: ${{ secrets.COS_SECRET_ID }}
+          COS_SECRET_KEY: ${{ secrets.COS_SECRET_KEY }}
+          COS_BUCKET: ${{ secrets.COS_BUCKET }}
+          COS_REGION: ${{ secrets.COS_REGION }}
       - name: Sync official collection
         id: sync
         run: npm run sync -- official --changed-from "${{ steps.last-success.outputs.sha }}" --changed-to "${{ github.event.workflow_run.head_sha }}"
